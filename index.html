@@ -1,0 +1,119 @@
+<!-- Tells the browser to use HTML5 document rules. -->
+<!DOCTYPE html>
+
+<!-- The root element contains all page content; lang="en" identifies English for browsers and screen readers. -->
+<html lang="en">
+  <!-- The head contains metadata and resources that do not appear directly in the page. -->
+  <head>
+    <!-- Sets UTF-8 character encoding so symbols and accented letters display correctly. -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the layout use the device's width and starts at the default 100% zoom. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the text shown in the browser tab. -->
+    <title>My Landing Page</title>
+
+    <!-- Loads Font Awesome so icons such as Facebook and GitHub can be displayed by CSS classes. -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.1.2/css/all.css">
+
+    <!-- Loads this project's stylesheet, including the styles imported by css/style.css. -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <!-- The body contains the visible content of the web page. -->
+  <body>
+    <!-- Banner section: a full-width hero with a background image and its text/button content. -->
+    <!-- class="banner" applies banner styles; style sets this section's background image directly in HTML. -->
+    <div class="banner" style="background-image: url('images/eibner-saliba-3T9dDY0WqDI-unsplash.jpg');">
+      <!-- container limits the content width and centers it according to the CSS rules. -->
+      <div class="container">
+        <!-- h1 is the most important heading; &amp; renders the text as "Explore ... & island getaways!". -->
+        <h1>Explore turquoise bays &amp; island getaways!</h1>
+
+        <!-- This paragraph provides a short description beneath the main heading. -->
+        <p>Plan coastal stays, ocean adventures, and authentic island dining around the world.</p>
+
+        <!-- This anchor becomes a styled primary button; href="#how-it-works" scrolls to that section's id. -->
+        <a class="btn-primary" href="#how-it-works">Start Exploring</a>
+      </div>
+    </div>
+
+    <!-- id allows the Start Exploring link to target this section; container applies shared width and centering styles. -->
+    <div id="how-it-works" class="container">
+      <!-- h2 is the section heading; text-center applies the site's heading alignment class. -->
+      <h2 class="text-center">Discover more!!</h2>
+
+      <!-- cards is the wrapper that lays out the individual card elements with flexbox styles. -->
+      <div class="cards">
+        <!-- Each card groups one image, heading, and description into a repeated content block. -->
+        <div class="card">
+          <!-- src identifies the image file; alt describes the image for accessibility and when it cannot load. -->
+          <img src="images/antonio-araujo-qCmf-4xvb2I-unsplash.jpg" alt="Beachfront pools and palm trees">
+
+          <!-- h4 gives this card a smaller subsection heading. -->
+          <h4>Coastal Stays</h4>
+
+          <!-- This paragraph explains the coastal-stays card's content. -->
+          <p>First pick beachfront resorts and pool retreats overlooking calm waters.</p>
+        </div>
+
+        <!-- This second card follows the same structure as the Coastal Stays card. -->
+        <div class="card">
+          <!-- Loads the jet-ski image and supplies accessible alternative text. -->
+          <img src="images/fadhila-nurhakim-tWJZhNgKgRA-unsplash.jpg" alt="Jet ski on blue ocean water">
+
+          <!-- h4 names the second card. -->
+          <h4>Ocean Adventures</h4>
+
+          <!-- This paragraph describes activities that the Ocean Adventures card promotes. -->
+          <p>Book jet skis, boat hops, and water sports along the coast.</p>
+        </div>
+
+        <!-- This third card follows the repeated card layout used above. -->
+        <div class="card">
+          <!-- Loads the island-meal image and describes it for accessibility. -->
+          <img src="images/eiliv-aceron-q4pns2LtGwk-unsplash.jpg" alt="Island meal served on banana leaf">
+
+          <!-- h4 names the third card. -->
+          <h4>Local Dining</h4>
+
+          <!-- This paragraph describes the dining experience featured by the card. -->
+          <p>Finally enjoy fresh grilled dishes and island flavors after your trip.</p>
+
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1578414734594-a36731ac603d?q=80&w=2067&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Le Wagon Airlines">
+          <h4>Book now at <span class="brand-highlight">Le Wagon</span> Airlines</h4>
+          <p>Reserve direct flights to island destinations and coastal getaways.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer section: contains the social-media icon links. -->
+    <div class="footer">
+      <!-- The links wrapper groups and positions all footer social links. -->
+      <div class="links">
+        <!-- href="#" makes this placeholder link return to the top instead of opening a real social profile. -->
+        <!-- Font Awesome classes draw the white/green Facebook icon, with fa-fw giving it a fixed width. -->
+        <a href="#"><i class="fab fa-fw fa-facebook-f"></i></a>
+
+        <!-- Placeholder GitHub link using its Font Awesome icon. -->
+        <a href="#"><i class="fab fa-fw fa-github"></i></a>
+
+        <!-- Placeholder Twitter link using its Font Awesome icon. -->
+        <a href="#"><i class="fab fa-fw fa-twitter"></i></a>
+
+        <!-- Placeholder Instagram link using its Font Awesome icon. -->
+        <a href="#"><i class="fab fa-fw fa-instagram"></i></a>
+        <footer>
+  <p>Crafted with HTML, CSS, and a lot of coffee ☕</p>
+</footer>
+      </div>
+    </div>
+  </body>
+
+<!-- Closes the root html element after all of the document's content. -->
+</html>

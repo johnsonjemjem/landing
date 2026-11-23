@@ -1,0 +1,12 @@
+.banner {
+  background-size: cover;
+  background-position: 75%;
+  min-height: 380px;
+  padding: 150px 0;
+}
+
+.banner h1,
+.banner p {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
